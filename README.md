@@ -45,7 +45,7 @@ No game data or retail BIOS is required to compile the committed native C.
 The bundled OpenBIOS is open source.
 
 ```sh
-git clone --branch master https://github.com/tetrisgm/RidgeRacerType4Remaster.git ridgeracertype4
+git clone --branch master https://github.com/tetrisgm/RidgeRacerType4Modernized.git ridgeracertype4
 cd ridgeracertype4
 git submodule update --init --recursive
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release \

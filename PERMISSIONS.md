@@ -1,8 +1,8 @@
-# Additional permissions for RidgeRacerType4Remaster
+# Additional permissions for RidgeRacerType4Modernized
 
 Copyright (c) 2026 Shokunin
 
-RidgeRacerType4Remaster is licensed under the
+RidgeRacerType4Modernized is licensed under the
 [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
 The permissions below are a separate grant in addition to that license; they
 do not change its standard text.
@@ -10,14 +10,14 @@ do not change its standard text.
 ## Authority to grant these permissions
 
 I, Shokunin, have authority from the relevant copyright holders to grant
-these additional permissions for RidgeRacerType4Remaster's project code covered by `LICENSE`.
+these additional permissions for RidgeRacerType4Modernized's project code covered by `LICENSE`.
 I grant these permissions to anyone using that code, subject to the conditions
 below. This authority and grant do not extend to third-party materials governed
 by separate terms or to rights in the original games.
 
 ## Donations and advertising
 
-Using, modifying, and distributing RidgeRacerType4Remaster, and developing, maintaining, and
+Using, modifying, and distributing RidgeRacerType4Modernized, and developing, maintaining, and
 distributing projects based on it, are permitted purposes under `LICENSE` when
 supported by:
 
@@ -45,7 +45,7 @@ voluntary if it purchases any such access or content.
 ## Scope and continuing terms
 
 This is a standing permission; no individual approval is needed for uses meeting
-these conditions. It covers current and earlier RidgeRacerType4Remaster versions identified
+these conditions. It covers current and earlier RidgeRacerType4Modernized versions identified
 as licensed under PolyForm Noncommercial 1.0.0, and future versions and free
 updates released with this statement. It also covers the rights in that code
 when used in modifications and derivative works.
@@ -59,7 +59,7 @@ These additional permissions do not limit any rights independently available
 under `LICENSE` or applicable law. Commercial uses outside the permissions in
 `LICENSE` and this statement require separate permission from the relevant
 copyright holders. Licensing inquiries may be directed to Shokunin at
-<https://github.com/tetrisgm/RidgeRacerType4Remaster/issues>.
+<https://github.com/tetrisgm/RidgeRacerType4Modernized/issues>.
 
 Third-party components retain their own licenses and notices. This statement
 grants no rights to original game code, game assets, disc images, retail BIOS
