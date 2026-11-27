@@ -47,7 +47,7 @@ fi
 # Docs at the zip root: DISC.md tells players which dump works; LICENSE covers
 # R4's own code in the executable (its mod plugins). Release notes go on the
 # release page, not in the zip.
-for _doc in DISC.md LICENSE; do
+for _doc in DISC.md LICENSE PERMISSIONS.md; do
   if [[ -f "${ROOT}/${_doc}" ]]; then
     EXTRA+=(--doc "${_doc}")
   fi

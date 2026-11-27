@@ -100,7 +100,7 @@ enabled = true
     for name in ('openbios.bin', 'OpenBIOS.LICENSE'):
         shutil.copy2(build / 'bios' / name, stage / 'bios' / name)
     # No cache, disc, extracted PS-X EXE, compiler, SDK, settings or saves are copied.
-    for name in ('LICENSE', 'THIRD-PARTY-LICENSES'):
+    for name in ('LICENSE', 'PERMISSIONS.md', 'THIRD-PARTY-LICENSES'):
         src = ROOT / name
         if src.is_dir():
             shutil.copytree(src, stage / name)

@@ -98,11 +98,14 @@ Bluetooth or USB controller does not require Steam.
 
 ## License
 
-MIT for this repository's own code — see `LICENSE`. Files adapted from
-MegaManX6Recomp (listed in `THIRD-PARTY-LICENSES/README.md`) stay under
-PolyForm Noncommercial 1.0.0, and the
-`psxrecomp` and `recomp-ui` (recomp-launcher) submodules carry their own licenses; release zips
-carry their notices in `licenses/` and `assets/`. R4: Ridge Racer Type 4 is
+PolyForm Noncommercial 1.0.0 for this repository's own code — see `LICENSE`.
+[PERMISSIONS.md](PERMISSIONS.md) grants standing permission for voluntary
+donations, sponsorships and advertising revenue; payment must not buy access to
+the software, games built with it, or their updates, features or content,
+including early access. The `psxrecomp` and `recomp-ui` (recomp-launcher)
+submodules, other third-party components and the MIT contributions listed in
+`THIRD-PARTY-LICENSES/README.md` keep their own licenses; release
+zips carry their notices in `licenses/` and `assets/`. R4: Ridge Racer Type 4 is
 © Namco (Bandai Namco Entertainment). Neither this repository nor its release
 zips contain the disc image or the game's data (models, textures, audio,
 movies, the `R4.BIN` overlays). Two things in them do come from the game:

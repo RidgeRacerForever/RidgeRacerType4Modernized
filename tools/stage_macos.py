@@ -102,7 +102,7 @@ enabled = true
     (stage / 'bios').mkdir()
     for name in ('openbios.bin', 'OpenBIOS.LICENSE'):
         shutil.copy2(build / 'bios' / name, stage / 'bios' / name)
-    for name in ('LICENSE', 'DISC.md', 'THIRD-PARTY-LICENSES'):
+    for name in ('LICENSE', 'PERMISSIONS.md', 'DISC.md', 'THIRD-PARTY-LICENSES'):
         source = ROOT / name
         if source.is_dir():
             shutil.copytree(source, stage / name)
