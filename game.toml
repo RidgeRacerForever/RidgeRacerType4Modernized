@@ -620,7 +620,6 @@ experimental_jogcon_force_feedback = false
 
 # Online mount gate: digests + track count + TOC fingerprint
 # (psxrecomp/docs/NETPLAY.md). required_tracks = 1 is correct for this disc.
-multitap_analog = true
 [netplay]
 require_cue = true
 required_tracks = 1
