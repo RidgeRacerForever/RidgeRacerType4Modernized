@@ -103,8 +103,7 @@ PolyForm Noncommercial 1.0.0 for this repository's own code — see `LICENSE`.
 donations, sponsorships and advertising revenue; payment must not buy access to
 the software, games built with it, or their updates, features or content,
 including early access. The `psxrecomp` and `recomp-ui` (recomp-launcher)
-submodules, other third-party components and the MIT contributions listed in
-`THIRD-PARTY-LICENSES/README.md` keep their own licenses; release
+submodules and other third-party components carry their own licenses; release
 zips carry their notices in `licenses/` and `assets/`. R4: Ridge Racer Type 4 is
 © Namco (Bandai Namco Entertainment). Neither this repository nor its release
 zips contain the disc image or the game's data (models, textures, audio,

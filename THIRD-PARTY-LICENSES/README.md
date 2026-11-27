@@ -90,45 +90,9 @@ The HD HUD pack bundled in
 Kuid0us, <https://github.com/Kuid0us/T4HDHUD>, re-keyed for the US disc by
 `tools/r4_hd_hud_pack.py` (`docs/HD_HUD.md`). Credit to Kuid0us.
 
-## yacineolivier-maker — contributions under MIT
+## yacineolivier-maker
 
-The race HUD, car effects, `r4_2026` lighting preset and PAL/NTSC work
-contributed by yacineolivier-maker (commit `c0922613` and its follow-up) were
-contributed under the MIT license and stay MIT: `src/mods/r4_car_effects.*`,
-`src/mods/r4_race_hud.cpp`, `src/mods/r4_race_state.*`, `postfx/r4_2026/`,
-`pal/`, `game_pal.toml`, `seeds/pal_funcs.txt`, `launcher/i18n/fr.json`, and
-their parts of the `r4.enhancement.car-effects` and `r4.enhancement.race-hud`
-packages. Their MIT notice (the license this repository used when they were
-contributed):
-
-    MIT License
-
-    Copyright (c) 2026 Shokunin
-
-    Permission is hereby granted, free of charge, to any person obtaining a copy
-    of this software and associated documentation files (the "Software"), to deal
-    in the Software without restriction, including without limitation the rights
-    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-    copies of the Software, and to permit persons to whom the Software is
-    furnished to do so, subject to the following conditions:
-
-    The above copyright notice and this permission notice shall be included in all
-    copies or substantial portions of the Software.
-
-    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-    SOFTWARE.
-
-    --------------------------------------------------------------------------------
-    Exceptions: the files listed in THIRD-PARTY-LICENSES/README.md as adapted from
-    MegaManX6Recomp remain under
-    the PolyForm Noncommercial License 1.0.0 of their author, and the psxrecomp and
-    recomp-ui submodules carry their own licenses. Those files are not covered by
-    the MIT grant above.
-
-Everything else in this repository is PolyForm Noncommercial 1.0.0
-(`LICENSE`, with `PERMISSIONS.md`).
+The race HUD, car effects, `r4_2026` lighting preset and PAL/NTSC work were
+contributed by yacineolivier-maker under MIT. On 2026-11-26 they agreed, through
+the project owner, to relicense these contributions under PolyForm
+Noncommercial 1.0.0 with `PERMISSIONS.md`, like the rest of this repository.
